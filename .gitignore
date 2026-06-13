@@ -1,0 +1,24 @@
+## Visual Studio / .NET Çıktıları ve Geçici Dosyalar
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Dinamik Üretilen Kriptografik Anahtarlar (Klasör Bağımsız)
+
+**/ca_private_pkcs8.b64
+**/ca_public_spki.b64
+**/client1_private_pkcs8.b64
+**/client1_public_spki.b64
+**/client2_private_pkcs8.b64
+**/client2_public_spki.b64
+**/ca_public_spki_from_ca.b64
+
+## Dinamik Üretilen Sertifika Çıktıları
+**/client1_cert.json
+**/client2_cert.json
+
+!img/
